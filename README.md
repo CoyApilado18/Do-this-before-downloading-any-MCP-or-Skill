@@ -55,4 +55,4 @@ This project took me approximately 40mins.
 
 ### Looking ahead
 
-I did this project today to learn how to... Another skill I want to learn is Claude Code Skills (Prompting best practices).
+I did this project today to learn how to create personal safety-check workflow powered by Claude. This ensure that I verify links, MCP servers or skills before I install those in my machine. Another skill I want to learn is Claude Code Skills (Prompting best practices).
